@@ -1,0 +1,4 @@
+Program je organizovan u vise celina.
+Postavljene su teksture za okruzenje igrice.
+
+Plan za sledeci izvestaj je da se obrade prepreke i bonusi za igraca.
