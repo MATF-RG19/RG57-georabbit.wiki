@@ -14,3 +14,6 @@ Popravljen je opseg x koordinate igraca, da moze da se skloni u stranu ali da ne
 Dodat je prikaz "GAME OVER! Press r/R to restart!" na ekranu, kada igrac udari u prepreku.
 Igrac se vise ne iscrtava kao lopta vec poprima oblik zeca :rabbit:  :rabbit2: 
 :smile: 
+
+EDIT_2:
+Postavljene su prepreke kroz koje igrac ne moze da prodje. Tako se sprecava da igrac stoji u mestu i da ostaje u igri. :space_invader: :video_game: 
