@@ -6,9 +6,11 @@ Igrac sada moze da se krece i kada udari u prepreku animacija prestaje sa radom,
 
 
 EDIT:
-Dodat je score igracu u zavisnosti od proteklog vremena. 
-Dodate su brzine igraca i prepreka. Brzina se povecava za odredjenu konstantu u zavisnosti od proteklog vremena.
+Dodat je score igracu u zavisnosti od toga da li je prosao kroz prepreku, a nije udario u nju. 
+Dodate su brzine igraca i prepreka. Brzina se povecava za odredjenu konstantu u zavisnosti od rezultata.
 U callback funkciji on_keyboard je dodato da se pritiskom na r/R igrica restartuje.
 Popravljen je opseg x koordinate igraca, da moze da se skloni u stranu ali da ne izadje sa ekrana.
 
-Dodat je prikaz "GAME OVER!" na ekranu, kada igrac udari u prepreku.
+Dodat je prikaz "GAME OVER! Press r/R to restart!" na ekranu, kada igrac udari u prepreku.
+Igrac se vise ne iscrtava kao lopta vec poprima oblik zeca :rabbit:  :rabbit2: 
+:smile: 
